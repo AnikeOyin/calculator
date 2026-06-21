@@ -29,9 +29,32 @@ input {
   border-radius: 20px;
   font-size: 25px;
   padding-left: 10px;
-  
 }
 
 .special-btn{
     background-color: blueviolet !important;
 }
+
+@media screen and (max-width: 700px) {
+    body {
+        width: 80%;
+        margin: 0 auto;
+    }    
+}
+
+@media screen and (max-width: 500px) {
+    input {
+        width: 100% !important;
+    }
+    .btn {
+        width: 75px;
+        height: 70px;
+    }
+ }
+
+ @media screen and (max-width: 500px) {
+    .btn {
+        width: 65px;
+        height: 60px;
+    }
+ }
